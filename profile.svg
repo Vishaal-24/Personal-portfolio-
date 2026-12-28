@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#1e293b"/>
+  <circle cx="150" cy="115" r="52" fill="#38bdf8"/>
+  <path d="M60 270 C60 202, 240 202, 240 270" fill="#38bdf8"/>
+  <text x="150" y="290" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="14" font-weight="bold">GOWTHAM S</text>
+</svg>
